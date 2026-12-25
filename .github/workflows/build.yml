@@ -27,6 +27,7 @@ jobs:
 
       - name: Install dependencies
         run: flutter pub get
+
       - name: Build APK
         run: |
           flutter build apk --release || true
@@ -39,8 +40,4 @@ jobs:
           path: |
             **/*.apk
             !**/build/intermediates/**
-
-        with:
-          name: app-release
-          path: build/app/outputs/flutter-apk/app-release.apk
 
